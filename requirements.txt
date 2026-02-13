@@ -1,0 +1,7 @@
+py-clob-client
+polymarket-apis
+httpx
+python-dotenv
+rich
+click
+websockets
